@@ -1,4 +1,4 @@
-![Global Knowledge Index 2023](gki-banner.png)
+![Global Knowledge Index 2023](gki-banner.jpeg)
 
 # Global Knowledge Index 2023
 
@@ -77,7 +77,7 @@ There is no code or workbook in this repository. To repeat the work: take the GK
 ## Contents
 
 - `README.md`: this file.
-- `gki-banner.png`: the banner above.
+- `gki-banner.jpeg`: the banner above.
 - `gki-report.pdf`: the written report, seven pages, covering the framework, the sub-indices, the construction steps and the results.
 - `gki-slides.pdf`: the project presentation, 13 slides.
 - `project-brief.pdf`: a one-page summary of the project.
