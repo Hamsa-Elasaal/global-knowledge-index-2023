@@ -8,7 +8,7 @@ How do 133 countries rank on the seven pillars of the Global Knowledge Index, an
 
 ## The data
 
-The Global Knowledge Index 2023: 133 countries scored on 7 knowledge pillars. The data is not included in this repository; the index is published by its own publisher and the scores can be downloaded from there.
+The Global Knowledge Index 2023: 133 countries scored on 7 knowledge pillars. The data file is not included in this repository; the scores are published with the index itself.
 
 ## The method
 
@@ -16,7 +16,7 @@ A comparative analysis in three steps: rank the countries, group them, then visu
 
 ## Main finding
 
-The analysis sets out Egypt's strengths and weaknesses on each of the seven pillars, alongside the ranking of all 133 countries. The pillar-level scores and Egypt's exact position are not recorded in this repository: the brief here is a one-page summary and the detail sits in the course report.
+The analysis sets out Egypt's strengths and weaknesses on each of the seven pillars, alongside the ranking of all 133 countries. The pillar-level scores and Egypt's exact position are not recorded in this repository: the brief here is a one-page summary and records none of them.
 
 ## Tools used
 
@@ -33,7 +33,7 @@ No workbook is included. Reproducing it means taking the GKI 2023 scores for the
 
 ## Notes
 
-- The GKI data file is not included; download the scores from the index's own site.
+- No country-level data file is included, and no scores are copied into this repository.
 - Every statement above comes from the one-page brief in this repository. Where the brief records no value, this README says so instead of filling it in.
 
 ---
