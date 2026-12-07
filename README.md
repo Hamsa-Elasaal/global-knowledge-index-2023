@@ -68,7 +68,7 @@ Egypt's strongest pillar is pre-university education, at 64.75 and rank 80. Its 
 
 ## Tools used
 
-The one-page brief lists Power BI and Excel. Neither the report nor the presentation names the tools used, and no workbook or dashboard is included.
+The project's one-page brief lists Power BI and Excel; that brief is not included in this repository. Neither the report nor the presentation names the tools used, and no workbook or dashboard is included.
 
 ## How to run / reproduce
 
@@ -80,7 +80,6 @@ There is no code or workbook in this repository. To repeat the work: take the GK
 - `gki-banner.jpeg`: the banner above.
 - `gki-report.pdf`: the written report, seven pages, covering the framework, the sub-indices, the construction steps and the results.
 - `gki-slides.pdf`: the project presentation, 13 slides.
-- `project-brief.pdf`: a one-page summary of the project.
 
 ## Notes
 
