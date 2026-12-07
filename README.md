@@ -1,41 +1,40 @@
 # Global Knowledge Index 2023
 
-How do 133 countries rank across the seven knowledge pillars, and where does Egypt stand?
+How do 133 countries rank on the seven knowledge pillars, and where does Egypt sit?
 
 ## The question
 
-How do 133 countries rank across the seven knowledge pillars, and where does Egypt stand?
+How do 133 countries rank on the seven pillars of the Global Knowledge Index, and where does Egypt fall?
 
 ## The data
 
-The 2023 Global Knowledge Index published by UNDP/MBRF: 133 countries across seven pillars. The workbook is **not included**; the index is public.
+The Global Knowledge Index 2023: 133 countries scored on 7 knowledge pillars. The data is not included in this repository; the index is published by its own publisher and the scores can be downloaded from there.
 
 ## The method
 
-Recomputed the index from pillar normalisation through weighted aggregation, then ranked countries and compared Egypt over two years.
+A comparative analysis in three steps: rank the countries, group them, then visualise the result in Power BI or Excel.
 
 ## Main finding
 
-Switzerland ranks 1st of 133, and Egypt climbs five places in two years.
+The analysis sets out Egypt's strengths and weaknesses on each of the seven pillars, alongside the ranking of all 133 countries. The pillar-level scores and Egypt's exact position are not recorded in this repository: the brief here is a one-page summary and the detail sits in the course report.
 
 ## Tools used
 
-`Excel`
+`Power BI`, `Excel`.
 
 ## How to run / reproduce
 
-No runnable code is included. Download the GKI 2023 workbook, then repeat the normalisation and weighted aggregation in Excel or a spreadsheet tool.
+No workbook is included. Reproducing it means taking the GKI 2023 scores for the 133 countries, ranking and grouping them, and rebuilding the visuals in Power BI or Excel.
 
 ## Contents
 
-- project-brief.pdf — a short visual summary of the project.
-- README.md — this file.
+- `README.md`: this file.
+- `project-brief.pdf`: a one-page summary of the project.
 
 ## Notes
 
-- No raw datasets, exam papers, lecture material, or third-party work are included in this repository.
-- Where a dataset is public, the source is named above so you can download it yourself.
-- Anything not verifiable from the project material is marked **TODO**.
+- The GKI data file is not included; download the scores from the index's own site.
+- Every statement above comes from the one-page brief in this repository. Where the brief records no value, this README says so instead of filling it in.
 
 ---
 
